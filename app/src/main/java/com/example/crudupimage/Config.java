@@ -1,8 +1,8 @@
 package com.example.crudupimage;
 
 public class Config {
-    // Nama folder proyek PHP aktif di C:/xampp/htdocs/
-    public static final String FOLDER_NAME = "itemlab";
+    // Isikan nama folder proyek PHP masing-masing di C:/xampp/htdocs/ (Contoh: "itemlab"):
+    public static final String FOLDER_NAME = "";
 
     // Isikan IP Wi-Fi Laptop masing-masing di bawah ini:
     public static final String LAPTOP_IP = "";
